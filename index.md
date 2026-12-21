@@ -4,7 +4,7 @@ Also referred to as the HOOS Innovation Lab.
 
 UVA School of Data Science · part of UVA's Center for Human Motion and Performance (CHAMP). Founding director: Natalie Kupperman, PhD, ATC ([personal site](https://n-kupperman.github.io), kupperman@virginia.edu).
 
-**Data for every side of the game.** HOOS Lab works with UVA Athletics and other teams on the field, in the training room and in the front office. We build the analytics, dashboards and data tools that staff, coaches and athletes actually use.
+**Data for every side of the game.** HOOS Lab works with UVA Athletics and other teams on the field, in the training room and in the front office.
 
 ## What we do
 Three areas, one shared data foundation, so the numbers match whether they're used for a game plan, a return to play or a season-ticket campaign.
