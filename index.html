@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOOS Lab | Health, Outcomes &amp; Optimization in Sport</title>
+<meta name="description" content="HOOS Lab at the UVA School of Data Science works with UVA Athletics and other teams on on-field and on-court analytics, athlete performance, and ticketing and development, turning data into decisions for staff, coaches and athletes.">
+<link rel="alternate" type="text/markdown" href="index.md" title="Markdown version">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"HOOS Lab (Health, Outcomes & Optimization in Sport)","alternateName":["HOOS Lab","HOOS Innovation Lab","Health, Outcomes and Optimization in Sport Lab"],"url":"https://hoos-lab.github.io/","parentOrganization":{"@type":"CollegeOrUniversity","name":"University of Virginia School of Data Science"},"founder":{"@type":"Person","name":"Natalie Kupperman","jobTitle":"Assistant Professor of Data Science","url":"https://n-kupperman.github.io","sameAs":["https://orcid.org/0000-0002-4156-0114","https://scholar.google.com/citations?user=D5kM8gUAAAAJ","https://www.linkedin.com/in/natalie-kupperman/"]},"email":"kupperman@virginia.edu","knowsAbout":["sports analytics","game and performance analytics","athlete performance and health","athlete monitoring","wearable technology","ticketing analytics","fan engagement","development and fundraising analytics","athlete data governance"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Libre+Franklin:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Schibsted+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#232D4B;--orange:#E57200;--ink:#1A2835;--sub:#3E4D72;--rule:#CED5E1;--display:"Oswald","Arial Narrow",sans-serif;--body:"Libre Franklin","Franklin Gothic Book",Arial,sans-serif;--mono:"JetBrains Mono",Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+a{color:var(--navy)}a:hover{color:var(--orange)}
+.wrap{max-width:1376px;margin:0 auto;padding:0 32px}
+.bar{border-bottom:1px solid var(--rule);font-family:"Schibsted Grotesk",sans-serif}
+.bar nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding-top:16px;padding-bottom:16px}
+.bar a{color:#15181E;text-decoration:none;font-size:15px;font-weight:500}
+.bar a:hover{color:#15181E;text-decoration:underline}
+.bar .back{font-weight:700}
+.mast{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;padding-bottom:18px;border-bottom:2px solid var(--navy);margin-top:32px}
+.mast .wm{font-family:var(--display);font-size:34px;font-weight:700;letter-spacing:.06em;color:var(--navy)}
+.mast .wm b{color:var(--orange)}
+.mast .meta{font-family:var(--mono);font-size:13px;color:var(--sub)}
+.notch{position:absolute;left:50%;bottom:-34px;width:64px;height:32px;margin-left:-32px;border:2px solid var(--navy);border-top:none;border-radius:0 0 32px 32px;background:#fff}
+h1,h2,h3{font-family:var(--display);color:var(--navy);text-transform:uppercase}
+.hero{margin-top:72px;display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center}
+.hero .copy{flex:999 1 520px;display:flex;flex-direction:column;gap:24px}
+.hero h1{margin:0;font-size:clamp(40px,5vw,70px);font-weight:700;line-height:1.02}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p{margin:0;font-size:19px;max-width:600px}
+.ctas{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.btn{font-family:var(--display);font-size:17px;letter-spacing:.08em;color:#fff;background:var(--navy);padding:14px 24px;border-radius:999px;text-decoration:none}
+.btn:hover{color:#fff;background:var(--orange)}
+.lnk{font-family:var(--display);font-size:16px;font-weight:600;letter-spacing:.08em;color:var(--orange);text-decoration:none}
+.lnk:hover{color:var(--navy)}
+figure{margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--mono);font-size:12px;color:var(--sub);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+section h2{margin:0 0 8px;font-size:28px;font-weight:600;letter-spacing:.06em}
+.block{margin-top:88px}
+.intro{margin:0 0 20px;font-size:18px;max-width:680px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+.col{border-top:2px solid var(--navy);padding:24px 0;display:flex;flex-direction:column;gap:12px}
+.col svg{width:100%;max-width:280px;height:80px}
+.col h3{margin:0;font-size:22px;font-weight:600;letter-spacing:.04em}
+.col p{margin:0;font-size:16px;line-height:1.6}
+.col ul{margin:0;padding:0;list-style:none;font-size:15px}
+.col li{padding:7px 0;border-top:1px solid var(--rule)}
+.col li:before{content:"—";color:var(--orange);margin-right:8px}
+.rows{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:0 32px}
+.rows>*{padding:18px 0;border-top:1px solid var(--rule)}
+.rows>:nth-child(-n+2){border-top:2px solid var(--navy)}
+.rows .k{font-family:var(--display);font-size:18px;font-weight:600;letter-spacing:.06em;color:var(--navy);text-transform:uppercase}
+.rows .v{font-size:17px}
+.latest{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 24px}
+.latest>*{padding:16px 0;border-top:1px solid var(--rule)}
+.latest>:nth-child(-n+2){border-top:2px solid var(--navy)}
+.latest .d{padding-top:19px}
+.latest .d{font-family:var(--mono);font-size:13px;color:var(--sub)}
+.latest .t{font-size:18px;font-weight:600}
+.latest .t a{color:inherit;text-decoration:none}.latest .t a:hover{color:var(--orange)}
+.latest .t small{display:block;font-weight:400;font-size:14px;color:var(--sub);margin-top:2px}
+.latest .r a{font-family:var(--display);font-size:14px;font-weight:600;letter-spacing:.1em;color:var(--orange);text-decoration:none}
+.person{display:flex;gap:16px;align-items:center}
+.person .ph{flex:none;width:72px;height:72px;border-radius:50%;background:#EFF2F6;border:2px solid var(--navy);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:24px;color:var(--navy)}
+.person .ph img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.person b{display:block;font-family:var(--display);font-size:20px;font-weight:600;letter-spacing:.04em;color:var(--navy)}
+.person span{font-size:15px}
+.sub{margin:40px 0 4px;font-size:18px;font-weight:600;letter-spacing:.1em;color:var(--sub);border-top:1px solid var(--rule);padding-top:20px}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px 28px;margin-top:16px}
+.person.sm{gap:12px}
+.person.sm .ph{width:52px;height:52px;font-size:17px}
+.person.sm b{font-size:16px}
+.join{margin-top:88px;display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between;border-top:2px solid var(--navy);padding-top:28px}
+.join h2{margin:0}
+.join p{margin:6px 0 0;font-size:17px;max-width:640px}
+footer{margin-top:80px;border-top:2px solid var(--navy);padding:18px 0 48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;color:var(--sub)}
+footer a{color:var(--sub)}
+@media (max-width:600px){.wrap{padding-left:20px;padding-right:20px}.hero{margin-top:56px}.rows,.latest{grid-template-columns:1fr}.rows .v,.latest .t{border-top:none!important;padding-top:0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:600px){.roster{grid-template-columns:1fr 1fr;gap:14px 16px}.person.sm{gap:10px}.person.sm .ph{width:40px;height:40px;font-size:14px}.person.sm b{font-size:13px;letter-spacing:.01em;line-height:1.25;overflow-wrap:anywhere}}
+/* mobile tap targets */
+.bar a{display:inline-block;padding:10px 0}
+.lnk{display:inline-block;padding:10px 0}
+.latest .t a{display:inline-block;padding:2px 0}
+footer a{display:inline-block;padding:6px 0}
+</style>
+</head>
+<body>
+<header class="bar"><nav class="wrap" aria-label="Site"><a class="back" href="https://n-kupperman.github.io/">← Natalie Kupperman, PhD, ATC</a><span style="display:flex;gap:22px;flex-wrap:wrap"><a href="#work">What we do</a><a href="#who">Who we help</a><a href="#latest">Latest</a><a href="#contact">Contact</a></span></nav></header>
+
+<main class="wrap">
+<div class="mast">
+<span class="wm">HOOS<b>·</b>LAB</span>
+<span class="meta">HEALTH, OUTCOMES &amp; OPTIMIZATION IN SPORT · UVA SCHOOL OF DATA SCIENCE</span>
+<div class="notch" aria-hidden="true"></div>
+</div>
+
+<section class="hero">
+<div class="copy">
+<h1>Data for every side of the <em>game.</em></h1>
+<p>HOOS Lab works with UVA Athletics and other teams on the field, in the training room and in the front office. We build the analytics, dashboards and data tools that staff, coaches and athletes actually use.</p>
+<div class="ctas"><a class="btn" href="#work">WHAT WE DO</a><a class="lnk" href="#contact">WORK WITH US →</a></div>
+</div>
+<figure style="flex:1 1 400px;max-width:560px">
+<svg role="img" aria-label="Illustration: a basketball half court with a shot chart. Most shots are navy dots; a cluster of corner threes is circled in orange as the zone to look at." viewBox="0 0 500 470" style="width:100%">
+<g fill="none" stroke="#232D4B" stroke-width="2">
+<rect x="10" y="10" width="480" height="450"/>
+<rect x="170" y="10" width="160" height="190"/>
+<circle cx="250" cy="200" r="60"/>
+<path d="M40,10 L40,150 A220,220 0 0 0 460,150 L460,10"/>
+<line x1="220" y1="40" x2="280" y2="40"/>
+<circle cx="250" cy="55" r="9"/>
+<path d="M190,460 A60,60 0 0 1 310,460"/>
+</g>
+<g fill="#232D4B">
+<circle cx="250" cy="90" r="7"/><circle cx="230" cy="120" r="7"/><circle cx="275" cy="110" r="7"/><circle cx="210" cy="75" r="7"/><circle cx="295" cy="80" r="7"/>
+<circle cx="150" cy="230" r="7"/><circle cx="350" cy="240" r="7"/><circle cx="250" cy="300" r="7"/><circle cx="120" cy="300" r="7"/><circle cx="380" cy="300" r="7"/>
+<circle cx="200" cy="260" r="7"/><circle cx="310" cy="190" r="7"/><circle cx="185" cy="170" r="7"/>
+</g>
+<g fill="#E57200"><circle cx="28" cy="40" r="7"/><circle cx="26" cy="72" r="7"/><circle cx="30" cy="104" r="7"/><circle cx="472" cy="48" r="7"/><circle cx="474" cy="86" r="7"/></g>
+<ellipse cx="28" cy="72" rx="22" ry="58" fill="none" stroke="#E57200" stroke-width="3" stroke-dasharray="8 6"/>
+<ellipse cx="473" cy="67" rx="22" ry="44" fill="none" stroke="#E57200" stroke-width="3" stroke-dasharray="8 6"/>
+</svg>
+<figcaption class="legend"><span><i style="background:#232D4B"></i>SHOT</span><span><i style="background:#E57200"></i>ZONE TO WATCH</span><span>ILLUSTRATION</span></figcaption>
+</figure>
+</section>
+
+<section id="work" class="block" aria-label="What we do">
+<h2>What we do</h2>
+<p class="intro">Three areas, one shared data foundation, so the numbers match whether they're used for a game plan, a return to play or a season-ticket campaign.</p>
+<div class="cols">
+<div class="col">
+<svg aria-hidden="true" viewBox="0 0 280 80"><g fill="none" stroke="#232D4B" stroke-width="2"><rect x="10" y="8" width="260" height="64"/><line x1="140" y1="8" x2="140" y2="72"/><circle cx="140" cy="40" r="14"/></g><g fill="#232D4B"><circle cx="60" cy="28" r="4"/><circle cx="90" cy="52" r="4"/><circle cx="200" cy="30" r="4"/></g><g stroke="#E57200" stroke-width="4" stroke-linecap="round"><line x1="214" y1="44" x2="226" y2="56"/><line x1="226" y1="44" x2="214" y2="56"/></g><path d="M92,50 C130,70 180,66 212,50" fill="none" stroke="#E57200" stroke-width="2.5" stroke-linecap="round"/></svg>
+<h3>On-field &amp; on-court analytics</h3>
+<p>Turning game, practice, tracking and video data into answers about lineups, tendencies and opponents.</p>
+<ul><li>Game and opponent reports</li><li>Lineup and possession analysis</li><li>Player tracking and video data</li><li>Recruiting and roster analytics</li></ul>
+</div>
+<div class="col">
+<svg aria-hidden="true" viewBox="0 0 280 80"><polyline fill="none" stroke="#232D4B" stroke-width="2.5" stroke-linejoin="round" points="10,44 40,42 56,30 68,56 82,40 110,42 130,40 140,14 152,66 164,36 190,42 220,40 240,32 252,50 270,42"/><circle cx="140" cy="14" r="6" fill="none" stroke="#E57200" stroke-width="3"/></svg>
+<h3>Performance &amp; athlete health</h3>
+<p>Training load, wearables, wellness and force-plate data, organized so performance staff and athletes see the same picture.</p>
+<ul><li>Load and readiness monitoring</li><li>Availability and return-to-play tracking</li><li>Wearable and force-plate data</li></ul>
+</div>
+<div class="col">
+<svg aria-hidden="true" viewBox="0 0 280 80"><g fill="#CED5E1"><rect x="10" y="12" width="14" height="10"/><rect x="28" y="12" width="14" height="10"/><rect x="46" y="12" width="14" height="10"/><rect x="64" y="12" width="14" height="10"/><rect x="10" y="28" width="14" height="10"/><rect x="28" y="28" width="14" height="10"/><rect x="10" y="44" width="14" height="10"/></g><g fill="#232D4B"><rect x="46" y="28" width="14" height="10"/><rect x="64" y="28" width="14" height="10"/><rect x="28" y="44" width="14" height="10"/><rect x="46" y="44" width="14" height="10"/><rect x="64" y="44" width="14" height="10"/><rect x="10" y="60" width="14" height="10"/><rect x="28" y="60" width="14" height="10"/><rect x="46" y="60" width="14" height="10"/><rect x="64" y="60" width="14" height="10"/></g><polyline fill="none" stroke="#232D4B" stroke-width="2.5" stroke-linejoin="round" points="110,60 140,56 170,50 200,44 230,30 262,18"/><circle cx="262" cy="18" r="6" fill="none" stroke="#E57200" stroke-width="3"/></svg>
+<h3>Ticketing, fans &amp; development</h3>
+<p>The business side of sport: who comes, who renews and who gives, so ticketing and development staff can plan with data.</p>
+<ul><li>Ticket sales, pricing and attendance</li><li>Season-ticket renewal and fan engagement</li><li>Donor and development analytics</li></ul>
+</div>
+</div>
+</section>
+
+<section id="who" class="block" aria-label="Who we help">
+<h2>Who we help</h2>
+<div class="rows">
+<span class="k">Staff</span><span class="v">Performance, sports medicine, strength and conditioning, operations, ticketing and development staff get dashboards and reports built around the decisions they make every day.</span>
+<span class="k">Coaches</span><span class="v">Game, opponent, lineup and recruiting analysis that fits into game prep and roster planning.</span>
+<span class="k">Athletes</span><span class="v">Clear views of their own performance and training data, and a say in how that data is collected and used.</span>
+<span class="k">Students</span><span class="v">UVA students do applied sports analytics work alongside staff through the School of Data Science's MSDS Sports Data Science Concentration and the Sports Analytics Club at UVA.</span>
+</div>
+</section>
+
+<section class="block" aria-label="How we work">
+<h2>How we work</h2>
+<div class="rows">
+<span class="k">Tools people use</span><span class="v">Dashboards and apps built with the staff who use them, and kept running after launch.</span>
+<span class="k">One data platform</span><span class="v">A shared Athletics and School of Data Science data platform on Microsoft Fabric and Azure, so every team works from the same clean, current data.</span>
+<span class="k">Data used responsibly</span><span class="v">Privacy, consent and security are built in from the start, with clear rules for how athlete data is collected, shared and used.</span>
+</div>
+</section>
+
+<section id="latest" class="block" aria-label="Latest">
+<h2>Latest</h2>
+<div class="latest">
+<span class="d">MAY 2026</span><span class="t"><a href="https://news.virginia.edu/content/inside-baseball-student-analytics-team-loves-figuring-out-how-win">Inside baseball: Student analytics team loves ‘figuring out how to win’</a><small>Feature · UVA Today · with MSDS student Adam Chow, director of UVA Baseball analytics</small></span>
+<span class="d">OCT 2025</span><span class="t">Athlete biometrics: balancing innovation and privacy<small>Invited talk · Carnegie Mellon Sports Analytics Conference</small></span>
+<span class="d">MAY 2025</span><span class="t"><a href="https://datascience.virginia.edu/news/uva-launches-inaugural-sports-research-and-technology-innovation-summit">UVA Sports Research and Technology Innovation Summit</a><small>Organized by HOOS Lab and the SDS Sports and Human Motion group · 70+ researchers, staff and industry partners</small></span>
+<span class="d">NOV 2024</span><span class="t">Beyond numbers: effective data communication in sports<small>Talk · Datapalooza, UVA School of Data Science</small></span>
+<span class="d">MAR 2024</span><span class="t">The call for large-scale, open science initiatives in sports science<small>Invited talk · MIT Sloan Sports Analytics Conference</small></span>
+<span class="d">MAR 2023</span><span class="t"><a href="https://news.virginia.edu/node/358501">Dribbles &amp; data: how UVA leverages science to build better basketball players</a><small>Feature · UVA Today</small></span>
+</div>
+<p style="margin:16px 0 0"><a class="lnk" href="https://n-kupperman.github.io/publications.html">RESEARCH &amp; PUBLICATIONS →</a></p>
+</section>
+
+<section class="block" aria-label="People">
+<h2>People</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px 32px;margin-top:20px">
+<div class="person"><span class="ph"><img src="people/natalie-kupperman.jpg" alt="Natalie Kupperman"></span><span><b>NATALIE KUPPERMAN, PHD, ATC</b><span>Founding director · Assistant Professor, UVA School of Data Science</span></span></div>
+</div>
+<h3 class="sub">Students</h3>
+<div class="roster"><div class="person sm"><span class="ph" aria-hidden="true">KA</span><b>KYLE ALT</b></div><div class="person sm"><span class="ph" aria-hidden="true">AA</span><b>AUSTIN ALVARADO</b></div><div class="person sm"><span class="ph" aria-hidden="true">CB</span><b>CAMERON BARLOW</b></div><div class="person sm"><span class="ph" aria-hidden="true">AD</span><b>AIDAN DOWD</b></div><div class="person sm"><span class="ph" aria-hidden="true">HF</span><b>HOMAYOUN FATEHI</b></div><div class="person sm"><span class="ph" aria-hidden="true">WF</span><b>WESLEY FLETCHER</b></div><div class="person sm"><span class="ph" aria-hidden="true">RF</span><b>RYAN FRYER</b></div><div class="person sm"><span class="ph" aria-hidden="true">JH</span><b>JACKSON HAIZ</b></div><div class="person sm"><span class="ph" aria-hidden="true">SH</span><b>SAMUEL HARRIS</b></div><div class="person sm"><span class="ph" aria-hidden="true">LH</span><b>LIAM HOPKINS</b></div><div class="person sm"><span class="ph" aria-hidden="true">RJ</span><b>RYAN JAMISON</b></div><div class="person sm"><span class="ph" aria-hidden="true">MJ</span><b>MERASIA JOHNSON</b></div><div class="person sm"><span class="ph" aria-hidden="true">CJ</span><b>CLAIRE JONES</b></div><div class="person sm"><span class="ph" aria-hidden="true">HJ</span><b>HENRY JONES</b></div><div class="person sm"><span class="ph" aria-hidden="true">JL</span><b>JISUNG LEE</b></div><div class="person sm"><span class="ph" aria-hidden="true">PQ</span><b>PAOLA QUIROGA</b></div><div class="person sm"><span class="ph" aria-hidden="true">JR</span><b>JADEN ROTHSCHILD</b></div><div class="person sm"><span class="ph" aria-hidden="true">JS</span><b>JACOB STALLARD</b></div><div class="person sm"><span class="ph" aria-hidden="true">JS</span><b>JONATHAN SUTKUS</b></div><div class="person sm"><span class="ph" aria-hidden="true">LV</span><b>LUKAS VROUWENVELDER</b></div></div>
+</section>
+
+<section id="contact" class="join" aria-label="Work with us">
+<div><h2>Work with HOOS Lab</h2><p>Athletics staff, coaches, athletes, other teams and students: if you have a question your data should be answering, get in touch.</p></div>
+<a class="btn" href="mailto:kupperman@virginia.edu">KUPPERMAN@VIRGINIA.EDU</a>
+</section>
+
+<footer><span>HOOS LAB · UVA SCHOOL OF DATA SCIENCE · PART OF UVA'S <a href="https://uva-champ.github.io/">CENTER FOR HUMAN MOTION AND PERFORMANCE (CHAMP)</a></span><span><a href="index.md">MARKDOWN VERSION</a> · <a href="llms.txt">LLMS.TXT</a></span></footer>
+</main>
+</body>
+</html>

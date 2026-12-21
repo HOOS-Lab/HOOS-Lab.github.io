@@ -1,0 +1,7 @@
+# HOOS Lab (Health, Outcomes & Optimization in Sport)
+
+> Sports science and sports analytics lab at the University of Virginia School of Data Science, founded and directed by Natalie Kupperman, PhD, ATC. Works with UVA Athletics and other teams on on-field and on-court analytics, athlete performance and health, and ticketing, fan and development analytics, for staff, coaches and athletes.
+
+## Pages
+- [HOOS Lab home](index.md): what the lab does, what it has built, latest work, contact
+- [Natalie Kupperman's site](https://n-kupperman.github.io/llms.txt): research group, advisory practice and all publications with summaries
